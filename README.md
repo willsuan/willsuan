@@ -1,4 +1,4 @@
-<img src="mountains-wide.png" alt="Layered mountain ridges under a night sky" width="100%">
+<img src="colorado-wide.png" alt="Snowy Colorado peaks above golden aspens" width="100%">
 
 ### Hi, I’m Will.
 
